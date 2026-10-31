@@ -1,0 +1,14 @@
+{
+  "name": "claude-skills",
+  "description": "Daniela's assorted Claude skills",
+  "owner": {
+    "name": "Daniela Baron"
+  },
+  "plugins": [
+    {
+      "name": "daniela",
+      "source": "./plugins/daniela",
+      "description": "Odds and ends I find useful"
+    }
+  ]
+}
