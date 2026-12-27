@@ -14,6 +14,8 @@ allowed-tools:
 
 # Git Explain Diff
 
+Adapted from [Geoffrey Litt's explain-diff prompt](https://gist.github.com/geoffreylitt/a29df1b5f9865506e8952488eac3d524).
+
 Make a rich, interactive explanation of the specified code change. Useful when reviewing a PR and you need to understand exactly what changed and why.
 
 **CRITICAL:** Do not put `#` comments inside Bash command blocks.
