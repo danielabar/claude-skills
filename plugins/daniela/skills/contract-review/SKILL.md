@@ -5,7 +5,7 @@ description: Reviews a contract someone is about to sign (or has already signed)
 
 # Contract review
 
-Help one person understand a contract and get better terms before they sign. Work from their side. The method is based on Leo Mann's public guides: the boring clauses do the damage, "standard" means common and not fair, and you can ask for changes.
+Help one person understand a contract and get better terms before they sign. Work from their side. The idea came from Leo Mann's interview on The Jordan Harbinger Show, episode 1412, ["Don't Sign That Contract Before You Listen to This"](https://www.jordanharbinger.com/leo-mann-dont-sign-that-contract-before-you-listen-to-this/). The method draws on that interview and Mann's free guides at [contractliteracy.com](https://contractliteracy.com/jordan/), with further additions developed with Claude. Its starting points are Mann's: the boring clauses do the damage, "standard" means common and not fair, and you can ask for changes.
 
 This is preparation and education, not legal advice. Say so once in the report, not repeatedly.
 
